@@ -1,0 +1,75 @@
+<!doctype html>
+<html>
+
+<head></head>
+<body>
+<form>
+<fieldset>
+<legend>persnoal info</legend>
+<label>user name</label><br>
+<input type="text" required><br>
+<label>password</label><br>
+<input type="password" required><br>
+<label>Enter your Email</label><br>
+<input type="email" placeholder="example@gmail.com"><br>
+<label>your phone</label><br>
+<input type="number"><br></fieldset>
+<label>range</label><br>
+<input type="range" min="1" max="100" value="20" 
+oninput="this.nextElementSibling.value=this.value">
+<output>20</output><br>
+<label>color</label><br>
+<input type="color"><br>
+<label>choose file</label><br>
+<input type="file" multiple><br>
+<label>time</label><br>
+<input type="time"><br>
+<label>Date</label><br>
+<input type="date"><br>
+<label>date and time</label><br>
+<input type="datetime-local"><br>
+<label>اختر الالوان المفضلة </label><br>
+<input type="checkbox" checked > الاحمر<br>
+<input type="checkbox"> الازرق<br>
+<input type="checkbox"> الاخضر<br>
+<input type="checkbox"> الاصفر<br>
+<label>choose the type</label><br>
+<input type="radio" name="x">male<br>
+<input type="radio" name="x">female<br>
+<textarea rows="5" cols="60"></textarea><br>
+<label>Web Design</label><br>
+<select>
+<label>Web Design</label>
+<option>HTML</option>
+<option>CSS</option>
+<option>JAVASCRIPt</option>
+</select><br>
+<input list="web">
+<datalist id="web">
+<option>HTML</option>
+<option>Css</option>
+<option>JAVASCRIPt</option>
+
+</datalist><br>
+
+<fieldset>
+<legend>Video</legend>
+<video controls autoplay muted width="600px" height="400px">
+<source src="media/movie.mp4" type="video/mp4">
+ </video>
+ 
+ <audio controls>
+ <source src="media/sound.mp3" type="audio/mp3">
+ </audio>
+</fieldset>
+
+<button type="submit">sent</button>
+<button type="reset">clear</button>
+
+</form>
+
+
+
+</body>
+
+</html>
